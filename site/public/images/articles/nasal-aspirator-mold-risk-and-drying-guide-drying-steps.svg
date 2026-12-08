@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">How to dry a baby nasal aspirator in four steps</title>
+  <desc id="svgDesc">Step 1 rinse the parts, step 2 shake the water out, step 3 stand the parts upright to air-dry, step 4 store only when fully dry.</desc>
+  <rect width="1200" height="360" fill="#f7f3ec"/>
+  <text x="600" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#2e2a24">Dry it fully, every time — four steps</text>
+  <text x="600" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#6b655a">A damp aspirator is the only thing mold needs. The routine takes about a minute.</text>
+
+  <!-- step cards -->
+  <g font-family="Georgia, serif">
+    <rect x="40" y="100" width="260" height="210" rx="14" fill="#ffffff" stroke="#e0d8c8" stroke-width="1.5"/>
+    <circle cx="170" cy="150" r="34" fill="#dcefe4"/>
+    <text x="170" y="163" text-anchor="middle" font-size="30" fill="#2f7d4f">1</text>
+    <text x="170" y="215" text-anchor="middle" font-size="19" font-weight="bold" fill="#2e2a24">Rinse</text>
+    <text x="170" y="242" text-anchor="middle" font-size="14" fill="#6b655a">Take it apart. Rinse the</text>
+    <text x="170" y="262" text-anchor="middle" font-size="14" fill="#6b655a">reusable parts in warm</text>
+    <text x="170" y="282" text-anchor="middle" font-size="14" fill="#6b655a">water. Bin the filter.</text>
+
+    <rect x="330" y="100" width="260" height="210" rx="14" fill="#ffffff" stroke="#e0d8c8" stroke-width="1.5"/>
+    <circle cx="460" cy="150" r="34" fill="#dcefe4"/>
+    <text x="460" y="163" text-anchor="middle" font-size="30" fill="#2f7d4f">2</text>
+    <text x="460" y="215" text-anchor="middle" font-size="19" font-weight="bold" fill="#2e2a24">Shake</text>
+    <text x="460" y="242" text-anchor="middle" font-size="14" fill="#6b655a">Shake each part over the</text>
+    <text x="460" y="262" text-anchor="middle" font-size="14" fill="#6b655a">sink. Tap the tip and</text>
+    <text x="460" y="282" text-anchor="middle" font-size="14" fill="#6b655a">chamber against your palm.</text>
+
+    <rect x="620" y="100" width="260" height="210" rx="14" fill="#ffffff" stroke="#e0d8c8" stroke-width="1.5"/>
+    <circle cx="750" cy="150" r="34" fill="#dcefe4"/>
+    <text x="750" y="163" text-anchor="middle" font-size="30" fill="#2f7d4f">3</text>
+    <text x="750" y="215" text-anchor="middle" font-size="19" font-weight="bold" fill="#2e2a24">Air-dry upright</text>
+    <text x="750" y="242" text-anchor="middle" font-size="14" fill="#6b655a">Stand parts opening-down</text>
+    <text x="750" y="262" text-anchor="middle" font-size="14" fill="#6b655a">on a rack, with space</text>
+    <text x="750" y="282" text-anchor="middle" font-size="14" fill="#6b655a">between them. No stacking.</text>
+
+    <rect x="910" y="100" width="250" height="210" rx="14" fill="#fdf6e3" stroke="#e8c96a" stroke-width="1.5"/>
+    <circle cx="1035" cy="150" r="34" fill="#fbeec2"/>
+    <text x="1035" y="163" text-anchor="middle" font-size="30" fill="#8a6d1a">4</text>
+    <text x="1035" y="215" text-anchor="middle" font-size="19" font-weight="bold" fill="#2e2a24">Store dry only</text>
+    <text x="1035" y="242" text-anchor="middle" font-size="14" fill="#6b655a">Reassemble only when</text>
+    <text x="1035" y="262" text-anchor="middle" font-size="14" fill="#6b655a">every part feels dry inside</text>
+    <text x="1035" y="282" text-anchor="middle" font-size="14" fill="#6b655a">and out. Never pack damp.</text>
+  </g>
+
+  <!-- arrows between cards -->
+  <g fill="#c9bfa9" font-family="Georgia, serif" font-size="28">
+    <text x="302" y="215" text-anchor="middle">&#8250;</text>
+    <text x="592" y="215" text-anchor="middle">&#8250;</text>
+    <text x="882" y="215" text-anchor="middle">&#8250;</text>
+  </g>
+
+  <text x="600" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8a8378">NoseFrida reset about 60–90 sec · GROWNSY reset about 120–180 sec · Never put the GROWNSY motor unit under water</text>
+</svg>
