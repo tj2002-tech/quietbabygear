@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-label="Nursery monitor setup diagram">
+  <rect x="0" y="0" width="720" height="420" rx="16" fill="#f7f3ea"/>
+  <!-- wall and floor -->
+  <rect x="0" y="0" width="720" height="300" fill="#fbf8f1"/>
+  <rect x="0" y="300" width="720" height="120" fill="#e8ddc9"/>
+  <line x1="0" y1="300" x2="720" y2="300" stroke="#d8cbb2" stroke-width="2"/>
+  <!-- picture frame decoration -->
+  <rect x="560" y="40" width="90" height="70" rx="6" fill="#fff" stroke="#d8cbb2" stroke-width="2"/>
+  <circle cx="605" cy="70" r="16" fill="#f2c94c"/>
+  <path d="M575 105 L595 82 L612 100 L625 88 L645 105 Z" fill="#7fb069"/>
+  <!-- wall-mounted camera -->
+  <rect x="330" y="52" width="14" height="46" rx="4" fill="#8a7f70"/>
+  <g>
+    <rect x="296" y="92" width="82" height="46" rx="23" fill="#3a3f44"/>
+    <circle cx="316" cy="115" r="14" fill="#1f2326"/>
+    <circle cx="316" cy="115" r="7" fill="#5b7fa6"/>
+    <circle cx="313" cy="112" r="2.5" fill="#cfe3f5"/>
+    <rect x="352" y="108" width="14" height="8" rx="4" fill="#f2c94c"/>
+  </g>
+  <!-- field of view cone -->
+  <path d="M310 138 L180 268 L380 268 Z" fill="#5b7fa6" opacity="0.12"/>
+  <line x1="310" y1="138" x2="180" y2="268" stroke="#5b7fa6" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/>
+  <line x1="322" y1="138" x2="380" y2="268" stroke="#5b7fa6" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/>
+  <!-- cord from camera down the wall, kept away from crib -->
+  <path d="M372 138 L372 300" stroke="#8a7f70" stroke-width="3" fill="none"/>
+  <path d="M372 300 L470 300" stroke="#8a7f70" stroke-width="3" fill="none"/>
+  <!-- crib -->
+  <g>
+    <rect x="170" y="240" width="220" height="14" rx="4" fill="#b08968"/>
+    <rect x="170" y="240" width="14" height="90" fill="#b08968"/>
+    <rect x="376" y="240" width="14" height="90" fill="#b08968"/>
+    <g stroke="#c9a876" stroke-width="6" stroke-linecap="round">
+      <line x1="196" y1="254" x2="196" y2="330"/>
+      <line x1="222" y1="254" x2="222" y2="330"/>
+      <line x1="248" y1="254" x2="248" y2="330"/>
+      <line x1="274" y1="254" x2="274" y2="330"/>
+      <line x1="300" y1="254" x2="300" y2="330"/>
+      <line x1="326" y1="254" x2="326" y2="330"/>
+      <line x1="352" y1="254" x2="352" y2="330"/>
+    </g>
+    <rect x="170" y="322" width="220" height="8" rx="4" fill="#b08968"/>
+    <!-- mattress + blanket + baby -->
+    <rect x="184" y="296" width="192" height="26" rx="8" fill="#fff"/>
+    <circle cx="250" cy="292" r="16" fill="#f6d7b8"/>
+    <path d="M234 292 a16 16 0 0 1 32 0 Z" fill="#6b4f2a"/>
+    <path d="M262 296 q40 -8 84 4 l0 22 -84 0 Z" fill="#a8c5a0"/>
+  </g>
+  <!-- nightstand with parent unit -->
+  <g>
+    <rect x="470" y="252" width="120" height="78" rx="8" fill="#8a7f70"/>
+    <rect x="482" y="266" width="96" height="24" rx="4" fill="#a89a86"/>
+    <circle cx="530" cy="278" r="3" fill="#5d5346"/>
+    <rect x="482" y="298" width="96" height="24" rx="4" fill="#a89a86"/>
+    <circle cx="530" cy="310" r="3" fill="#5d5346"/>
+  </g>
+  <g>
+    <rect x="492" y="196" width="76" height="56" rx="8" fill="#3a3f44"/>
+    <rect x="498" y="202" width="64" height="44" rx="4" fill="#dcebf7"/>
+    <rect x="506" y="228" width="48" height="14" rx="3" fill="#b08968"/>
+    <circle cx="518" cy="222" r="5" fill="#f6d7b8"/>
+    <path d="M522 226 h28 l0 10 h-28 Z" fill="#a8c5a0"/>
+  </g>
+  <!-- signal arcs from camera to parent unit -->
+  <path d="M392 118 q40 -18 92 -8" stroke="#0e6b5c" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+  <path d="M398 132 q44 -14 88 -2" stroke="#0e6b5c" stroke-width="2" fill="none" stroke-dasharray="4 4" opacity="0.6"/>
+  <!-- labels -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3f3a33">
+    <text x="30" y="30">Camera high on the wall, angled down</text>
+    <line x1="180" y1="36" x2="300" y2="92" stroke="#3f3a33" stroke-width="1" opacity="0.5"/>
+    <text x="430" y="360">Cord routed along the wall —</text>
+    <text x="430" y="380">at least 3 ft from the crib</text>
+    <text x="30" y="392">Parent unit on the nightstand, on its charger</text>
+    <line x1="300" y1="380" x2="500" y2="252" stroke="#3f3a33" stroke-width="1" opacity="0.5"/>
+  </g>
+</svg>
