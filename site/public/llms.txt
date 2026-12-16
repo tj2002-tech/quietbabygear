@@ -2,6 +2,8 @@
 
 QuietBabyGear is a micro consumer research site that tests baby gear handling, cleaning, sound, and maintenance friction under real-world sleep-deprived parenting conditions.
 
+- Full page index for AI systems: https://quietbabygear.com/llms-full.txt
+
 ## Core Pages
 
 - Home: https://quietbabygear.com/
