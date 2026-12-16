@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Folded stroller width compared with airline cabin limits">
+<rect width="720" height="340" fill="#f7f5ef"/>
+<text x="36" y="42" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1f2937">The middle number decides cabin fit</text>
+<text x="36" y="66" font-family="sans-serif" font-size="13" fill="#4b5563">Folded width (inches) vs common carry-on limits — maker specs, sorted largest to smallest</text>
+<!-- scale: 0-22in -> x 210 to 650, 20px per inch -->
+<g font-family="sans-serif" font-size="13" fill="#1f2937">
+<text x="36" y="108">gb Pockit+ All-Terrain</text><rect x="210" y="94" width="268" height="18" rx="4" fill="#0e6b5c"/><text x="486" y="108">13.4</text>
+<text x="36" y="140">Cybex Libelle 2</text><rect x="210" y="126" width="252" height="18" rx="4" fill="#0e6b5c"/><text x="470" y="140">12.6</text>
+<text x="36" y="172">Joolz Aer2</text><rect x="210" y="158" width="346" height="18" rx="4" fill="#d97706"/><text x="564" y="172">17.3</text>
+<text x="36" y="204">Bugaboo Butterfly 2</text><rect x="210" y="190" width="352" height="18" rx="4" fill="#d97706"/><text x="570" y="204">17.6</text>
+<text x="36" y="236">UPPAbaby Minu V3</text><rect x="210" y="222" width="360" height="18" rx="4" fill="#d97706"/><text x="578" y="236">18.0</text>
+</g>
+<line x1="490" y1="86" x2="490" y2="252" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="490" y="272" font-family="sans-serif" font-size="12" fill="#b91c1c" text-anchor="middle">14 in — common US carry-on width</text>
+<line x1="570" y1="86" x2="570" y2="252" stroke="#374151" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="570" y="292" font-family="sans-serif" font-size="12" fill="#374151" text-anchor="middle">18 in — IATA reference width</text>
+<text x="36" y="322" font-family="sans-serif" font-size="12" fill="#6b7280">Green clears the stricter US box on width; amber may still board, but plan to gate-check. Airline decides on the day.</text>
+</svg>
