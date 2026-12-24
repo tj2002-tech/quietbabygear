@@ -4,7 +4,7 @@
 // harvested from the live site on 2026-12-16. When adding a page, add its
 // entry here alongside sitemap.xml.ts and public/llms.txt, and bump
 // UPDATED. Astro emits this endpoint on every build, like sitemap.xml.ts.
-const UPDATED = "2026-12-22";
+const UPDATED = "2026-12-24";
 
 const pages = [
   {
@@ -44,6 +44,12 @@ const pages = [
     "title": "Articles",
     "summary": "QuietBabyGear buying guides and explainers built on first-party testing: cleaning time, sound, and maintenance friction under real-world sleep-deprived parenting conditions.",
     "topics": []
+  },
+  {
+    "url": "https://quietbabygear.com/articles/best-air-purifier-for-baby-nursery/",
+    "title": "Best Air Purifier for a Baby Nursery: Quiet HEPA, No Ozone",
+    "summary": "Dreo 539 at $69.97 vs Dreo 338 at $89.95: AHAM CADR, room size, noise and filter costs compared. Mechanical HEPA, no ozone. Spec comparison, prices verified December 24, 2026.",
+    "topics": ["The shortlist at a glance", "Full parameter comparison", "First, the rules that matter more than the brand", "FAQ"]
   },
   {
     "url": "https://quietbabygear.com/articles/best-baby-swing-under-100/",
