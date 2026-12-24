@@ -492,3 +492,11 @@ p {
   }
 }
 
+
+/* Product comparison tables: product photos in equal header boxes (2026-12-24) */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 24px 0; }
+.table-scroll .data-table { margin: 0; min-width: 560px; }
+.compare-table th .product-img { height: 200px; display: flex; align-items: center; justify-content: center; background: var(--white); border: 1px solid var(--line); margin-bottom: 10px; }
+.compare-table th .product-img img { max-height: 100%; max-width: 100%; object-fit: contain; }
+.compare-table td:first-child { font-weight: 700; }
+@media (max-width: 820px) { .compare-table th .product-img { height: 120px; } }
