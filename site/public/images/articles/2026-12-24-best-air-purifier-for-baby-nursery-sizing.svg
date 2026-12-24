@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Nursery sizing chart: smoke CADR needed is about two thirds of floor area; Dreo 338 is 115 CFM and Dreo 539 is 158 CFM">
+  <rect width="720" height="360" fill="#f7f5f0"/>
+  <text x="36" y="44" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2937">Size by CADR, not by the box headline</text>
+  <text x="36" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4b5563">EPA rule of thumb: smoke CADR at least two-thirds of the room's floor area (sq ft)</text>
+  <!-- bars: scale 3 px per CFM, baseline x=210 -->
+  <text x="36" y="118" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">100 sq ft nursery</text>
+  <rect x="210" y="102" width="195" height="24" rx="4" fill="#9ca3af"/>
+  <text x="415" y="119" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">needs ~65 CFM</text>
+  <text x="36" y="162" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">150 sq ft nursery</text>
+  <rect x="210" y="146" width="300" height="24" rx="4" fill="#9ca3af"/>
+  <text x="520" y="163" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">needs ~100 CFM</text>
+  <text x="36" y="216" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0e6b5c">Dreo 338</text>
+  <rect x="210" y="200" width="345" height="24" rx="4" fill="#0e6b5c"/>
+  <text x="565" y="217" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">115 CFM</text>
+  <text x="36" y="260" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309">Dreo 539</text>
+  <rect x="210" y="244" width="474" height="24" rx="4" fill="#d97706"/>
+  <text x="640" y="261" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">158</text>
+  <text x="36" y="312" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563">Both clear a typical nursery with headroom. The 856 / 1,176 sq ft box figures assume</text>
+  <text x="36" y="332" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563">one air change per hour; at 4.8 changes per hour the rated rooms are 178 and 245 sq ft.</text>
+</svg>
