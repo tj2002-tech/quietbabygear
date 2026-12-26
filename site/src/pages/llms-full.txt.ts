@@ -4,7 +4,7 @@
 // harvested from the live site on 2026-12-16. When adding a page, add its
 // entry here alongside sitemap.xml.ts and public/llms.txt, and bump
 // UPDATED. Astro emits this endpoint on every build, like sitemap.xml.ts.
-const UPDATED = "2026-12-24";
+const UPDATED = "2026-12-26";
 
 const pages = [
   {
@@ -44,6 +44,12 @@ const pages = [
     "title": "Articles",
     "summary": "QuietBabyGear buying guides and explainers built on first-party testing: cleaning time, sound, and maintenance friction under real-world sleep-deprived parenting conditions.",
     "topics": []
+  },
+  {
+    "url": "https://quietbabygear.com/articles/best-bedside-bassinet-for-newborns/",
+    "title": "Best Bedside Bassinet for Newborns: Rocking, Budget, or Playard Combo",
+    "summary": "Uuoeebb 2-in-1 at $79.99 vs Angelbliss BN08 rocking at $209.99 vs BCR03-PRO 5-in-1 at $269.99: bed-height fit, weight limits and cost per month compared. Spec comparison, prices verified December 26, 2026.",
+    "topics": ["The shortlist at a glance", "Full parameter comparison", "First, the rules that matter more than the brand", "The math: cost per month of use", "FAQ"]
   },
   {
     "url": "https://quietbabygear.com/articles/best-air-purifier-for-baby-nursery/",
