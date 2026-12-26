@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Bed-height fit diagram: measure from the floor to the top of your mattress, then match the bassinet height range">
+  <rect width="720" height="340" fill="#fdf8f2"/>
+  <text x="36" y="44" font-family="Georgia,serif" font-size="24" fill="#2b2118">Measure your bed first, then pick the bassinet</text>
+  <text x="36" y="72" font-family="Arial,sans-serif" font-size="14" fill="#6b5d4f">Floor to top of mattress is the number that decides fit — not the bed frame height.</text>
+  <!-- floor -->
+  <line x1="36" y1="290" x2="684" y2="290" stroke="#b09a7f" stroke-width="3"/>
+  <!-- adult bed -->
+  <rect x="70" y="215" width="250" height="26" rx="6" fill="#e8dcc8" stroke="#b09a7f"/>
+  <rect x="70" y="241" width="250" height="49" fill="#d9c8ab"/>
+  <rect x="82" y="196" width="70" height="20" rx="8" fill="#fff" stroke="#b09a7f"/>
+  <text x="120" y="268" font-family="Arial,sans-serif" font-size="13" fill="#2b2118">Your bed</text>
+  <!-- bassinet -->
+  <rect x="340" y="205" width="170" height="52" rx="8" fill="#fff" stroke="#c96f2e" stroke-width="2.5"/>
+  <line x1="340" y1="231" x2="510" y2="231" stroke="#e8dcc8" stroke-width="4"/>
+  <line x1="360" y1="257" x2="350" y2="290" stroke="#c96f2e" stroke-width="3"/>
+  <line x1="490" y1="257" x2="500" y2="290" stroke="#c96f2e" stroke-width="3"/>
+  <text x="378" y="225" font-family="Arial,sans-serif" font-size="13" fill="#2b2118">Bedside bassinet</text>
+  <!-- measure arrow -->
+  <line x1="560" y1="215" x2="560" y2="290" stroke="#2b2118" stroke-width="2"/>
+  <polygon points="560,208 554,220 566,220" fill="#2b2118"/>
+  <polygon points="560,297 554,285 566,285" fill="#2b2118"/>
+  <line x1="320" y1="215" x2="575" y2="215" stroke="#2b2118" stroke-dasharray="5 5"/>
+  <text x="578" y="245" font-family="Arial,sans-serif" font-size="13" fill="#2b2118">Mattress-top</text>
+  <text x="578" y="263" font-family="Arial,sans-serif" font-size="13" fill="#2b2118">height</text>
+  <text x="36" y="322" font-family="Arial,sans-serif" font-size="13.5" fill="#6b5d4f">Angelbliss BN08 adjusts 20.87–25.59 in · BCR03-PRO bedside mode fits mattress tops 20–24 in · Uuoeebb range not stated in our verified notes</text>
+</svg>
