@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<rect width="800" height="420" fill="#fdf8f2"/>
+<text x="40" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#333">Newborn cloth diaper stash math</text>
+<text x="40" y="78" font-family="sans-serif" font-size="15" fill="#555">10-12 changes a day, wash every other day = 24 diapers (four 6-packs)</text>
+<g font-family="sans-serif" font-size="14" fill="#333">
+<text x="40" y="130">Amazon Simply Neutrals 6-pack $30.39 x4</text>
+<rect x="40" y="142" width="304" height="30" rx="4" fill="#7fb069"/>
+<text x="356" y="163" font-weight="bold">$121.56</text>
+<text x="40" y="205">Amazon A-Mushrooms 5-layer $40.84 x4</text>
+<rect x="40" y="217" width="408" height="30" rx="4" fill="#e0a458"/>
+<text x="460" y="238" font-weight="bold">$163.36</text>
+<text x="40" y="280">Maker store 6-pack $42.99 x4</text>
+<rect x="40" y="292" width="430" height="30" rx="4" fill="#bc6c25"/>
+<text x="482" y="313" font-weight="bold">$171.96</text>
+</g>
+<text x="40" y="365" font-family="sans-serif" font-size="13" fill="#666">Prices verified Dec 28, 2026. One-size fit 8-40 lb (maker). Bar length proportional to stash cost.</text>
+<text x="40" y="390" font-family="sans-serif" font-size="13" fill="#666">Break-even vs disposables at an assumed $0.25/diaper, 10/day: about 49 days (Amazon stash).</text>
+</svg>
