@@ -4,7 +4,7 @@
 // harvested from the live site on 2026-12-16. When adding a page, add its
 // entry here alongside sitemap.xml.ts and public/llms.txt, and bump
 // UPDATED. Astro emits this endpoint on every build, like sitemap.xml.ts.
-const UPDATED = "2026-12-26";
+const UPDATED = "2026-12-28";
 
 const pages = [
   {
@@ -44,6 +44,12 @@ const pages = [
     "title": "Articles",
     "summary": "QuietBabyGear buying guides and explainers built on first-party testing: cleaning time, sound, and maintenance friction under real-world sleep-deprived parenting conditions.",
     "topics": []
+  },
+  {
+    "url": "https://quietbabygear.com/articles/cloth-diapers-for-newborns-cost/",
+    "title": "Cloth Diapers for Newborns: What a Full Stash Really Costs",
+    "summary": "A newborn cloth diaper stash costs about $121.56 on Amazon or $171.96 direct for 24 Mama Koala 3.0 pocket diapers. Stash math, fit limits and break-even vs disposables. Prices verified December 28, 2026.",
+    "topics": ["The shortlist at a glance", "Full parameter comparison", "How many cloth diapers does a newborn actually need?", "Amazon vs direct: the same diaper, two prices", "The math: cloth stash vs disposables", "FAQ"]
   },
   {
     "url": "https://quietbabygear.com/articles/best-bedside-bassinet-for-newborns/",
