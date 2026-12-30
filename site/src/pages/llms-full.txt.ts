@@ -4,7 +4,7 @@
 // harvested from the live site on 2026-12-16. When adding a page, add its
 // entry here alongside sitemap.xml.ts and public/llms.txt, and bump
 // UPDATED. Astro emits this endpoint on every build, like sitemap.xml.ts.
-const UPDATED = "2026-12-28";
+const UPDATED = "2026-12-30";
 
 const pages = [
   {
@@ -44,6 +44,12 @@ const pages = [
     "title": "Articles",
     "summary": "QuietBabyGear buying guides and explainers built on first-party testing: cleaning time, sound, and maintenance friction under real-world sleep-deprived parenting conditions.",
     "topics": []
+  },
+  {
+    "url": "https://quietbabygear.com/articles/best-muslin-swaddle-blanket/",
+    "title": "Best Muslin Swaddle Blanket for Newborns: 6-Layer vs Single-Layer",
+    "summary": "HardNok 6-layer 43x43 muslin at $18.99 vs classic single-layer 47x47 cotton muslin: size, warmth, wash count and safe-swaddle limits compared. Spec comparison, price verified December 30, 2026.",
+    "topics": ["The shortlist at a glance", "Full parameter comparison", "Layers are the decision, not prints", "How many swaddle blankets do you actually need?", "Safe swaddling limits worth knowing before you buy", "FAQ"]
   },
   {
     "url": "https://quietbabygear.com/articles/cloth-diapers-for-newborns-cost/",
