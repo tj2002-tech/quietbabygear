@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">Playpen footprint comparison for small spaces</title>
+<desc id="d">Top-down footprint of a 50 by 50 inch playpen (17.4 square feet) next to a larger 71 by 59 inch playpen format (29.1 square feet), drawn to the same scale, plus a note that the 50 by 50 model folds into a carry bag.</desc>
+<rect width="720" height="420" fill="#fdf8f2"/>
+<text x="36" y="44" font-family="Georgia, serif" font-size="24" fill="#2b2620">Footprint is the small-space decision</text>
+<text x="36" y="70" font-family="Verdana, sans-serif" font-size="13" fill="#6b5f52">Top-down, same scale. Areas are our arithmetic from the stated dimensions.</text>
+<!-- 50x50: scale 3.2 px per inch -->
+<rect x="60" y="110" width="160" height="160" rx="10" fill="#e8f0e4" stroke="#5a7a4a" stroke-width="3"/>
+<rect x="76" y="126" width="128" height="128" rx="8" fill="none" stroke="#9db98f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="140" y="182" text-anchor="middle" font-family="Verdana, sans-serif" font-size="17" font-weight="bold" fill="#2b2620">50 × 50 in</text>
+<text x="140" y="206" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#4a4238">17.4 sq ft</text>
+<text x="140" y="226" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#6b5f52">Angelbliss BP05</text>
+<text x="140" y="296" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#6b5f52">about 15% of a 10 × 12 ft room</text>
+<!-- 71x59 -->
+<rect x="300" y="110" width="227" height="189" rx="10" fill="#f3e6da" stroke="#a97b50" stroke-width="3"/>
+<rect x="316" y="126" width="195" height="157" rx="8" fill="none" stroke="#c9a582" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="413" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="17" font-weight="bold" fill="#2b2620">71 × 59 in</text>
+<text x="413" y="220" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#4a4238">29.1 sq ft</text>
+<text x="413" y="240" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#6b5f52">larger playpen format</text>
+<text x="413" y="326" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#6b5f52">about 24% of a 10 × 12 ft room</text>
+<!-- folded -->
+<rect x="580" y="110" width="86" height="27" rx="6" fill="#e3e9f2" stroke="#5a6f8a" stroke-width="3"/>
+<text x="623" y="162" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#2b2620">Folded</text>
+<text x="623" y="182" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#4a4238">into carry bag</text>
+<text x="623" y="202" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" fill="#6b5f52">tool-free (maker)</text>
+<text x="36" y="386" font-family="Verdana, sans-serif" font-size="13" fill="#4a4238">The 50 × 50 gives up about 40% of the floor area — and buys back a walkway.</text>
+</svg>
