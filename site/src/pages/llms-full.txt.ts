@@ -4,7 +4,7 @@
 // harvested from the live site on 2026-12-16. When adding a page, add its
 // entry here alongside sitemap.xml.ts and public/llms.txt, and bump
 // UPDATED. Astro emits this endpoint on every build, like sitemap.xml.ts.
-const UPDATED = "2027-01-01";
+const UPDATED = "2027-01-02";
 
 const pages = [
   {
@@ -263,11 +263,14 @@ const pages = [
   {
     "url": "https://quietbabygear.com/articles/quietest-electric-nasal-aspirator/",
     "title": "Quietest Electric Nasal Aspirator: What We Actually Measured",
-    "summary": "The only electric nasal aspirator we have measured is the GROWNSY at about 46 dB on its lowest setting. Momcozy and Braun are marketed as quiet but untested by us, and the manual NoseFrida is silent. Prices verified November 22, 2026.",
+    "summary": "The only electric nasal aspirator we have measured is the GROWNSY at about 46 dB on its lowest setting. Momcozy and Braun are marketed as quiet but untested by us, and the manual NoseFrida is silent. Prices verified November 22, 2026. Reviewed January 2, 2027; prices are the November 22, 2026 snapshot.",
     "topics": [
+      "The answer at a glance",
       "The shortlist for quiet operation",
       "Compare at a glance",
       "How to judge \"quiet\" before you buy",
+      "FAQ",
+      "Sources and evidence",
       "Affiliate disclosure"
     ]
   },
