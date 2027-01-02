@@ -12,7 +12,7 @@ const jsonLd = [
     description,
     image: `https://quietbabygear.com${image}`,
     datePublished: "2026-11-22",
-    dateModified: "2026-11-22",
+    dateModified: "2027-01-02",
     author: {
       "@type": "Organization",
       name: "QuietBabyGear"
@@ -31,6 +31,52 @@ const jsonLd = [
       { "@type": "ListItem", position: 2, name: "Articles", item: "https://quietbabygear.com/articles/" },
       { "@type": "ListItem", position: 3, name: "Quietest Electric Nasal Aspirator", item: "https://quietbabygear.com/articles/quietest-electric-nasal-aspirator/" }
     ]
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+          {
+              "@type": "Question",
+              "name": "What is the quietest electric nasal aspirator?",
+              "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Of the electrics we have actually measured, the GROWNSY: about 46 dB on its lowest setting (SP-1) with a phone decibel meter, roughly the level of a quiet room. The Momcozy BreezyClear and Braun BNA100US are marketed as quiet but untested by us, so we have no sound reading for either and do not rank them on noise. If absolute silence matters most, the manual Frida Baby NoseFrida makes no motor noise at all."
+              }
+          },
+          {
+              "@type": "Question",
+              "name": "Is 46 dB quiet for a baby nasal aspirator?",
+              "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, for a lowest setting. 46 dB is about the level of a quiet room — far below a normal conversation (around 60 dB) and below most household appliances. But remember it is a phone-meter reading on the lowest suction level; higher settings will be louder, and the vibration next to a baby's face matters as much as the number."
+              }
+          },
+          {
+              "@type": "Question",
+              "name": "Are electric nasal aspirators louder than manual ones?",
+              "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, by definition: any electric aspirator has a motor, and any manual aspirator has none. The NoseFrida is completely silent because there is nothing to make noise. The real question is whether the electric you choose is quiet enough on its lowest setting — and for the Grownsy, our measurement says it is."
+              }
+          },
+          {
+              "@type": "Question",
+              "name": "Does a quieter aspirator mean weaker suction?",
+              "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not necessarily. The Grownsy's SP-1 is both its quietest and its gentlest setting, but it has higher settings for thicker mucus — those are louder. Quietness tracks the setting, not the device's maximum power. A high maximum suction figure, like the Momcozy's 65 kPa, says nothing about how loud the device is at the low setting you will actually use most."
+              }
+          },
+          {
+              "@type": "Question",
+              "name": "When will the Momcozy and Braun be ranked on noise?",
+              "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not until we measure them ourselves. Until then they stay on our not-yet list: marketed as quiet is a manufacturer claim, not a decibel reading, and Braun does not publish a decibel figure for the BNA100US. We will update this page with a measured reading, the suction setting it was taken at, and a new verified date if and when we test them."
+              }
+          }
+      ]
   }
 ];
 ---
@@ -40,6 +86,42 @@ const jsonLd = [
     <p class="eyebrow">Quiet guide</p>
     <h1>Quietest Electric Nasal Aspirator: What We Actually Measured</h1>
     <p class="lead"><strong>Short answer:</strong> If you want the quietest electric nasal aspirator we can back up with a measurement, it is the <strong>GROWNSY</strong> — the only electric model we have tested. On its lowest setting (SP-1) it read about <strong>46 dB</strong> on a phone decibel meter, roughly the level of a quiet room. The other electrics on our shortlist — the Momcozy BreezyClear and the Braun BNA100US — are marketed as quiet, but we have not tested them, so we have no sound reading for either and will not rank them on noise. And one honest caveat up front: the quietest aspirator of any kind we have tested is not electric at all. The manual Frida Baby NoseFrida makes no motor noise whatsoever. If silence is your top priority, that matters more than any electric ranking. See the full shortlist: <a href="/best/baby-nasal-aspirators/">Best baby nasal aspirator for 3AM cleanup</a>.</p>
+    <p><em>Reviewed January 2, 2027. The prices and ratings on this page are the snapshot verified November 22, 2026, and were not changed in this review; check the retailer for the current price before buying.</em></p>
+
+    <h2>The answer at a glance</h2>
+    <div class="table-scroll"><table class="data-table">
+      <thead>
+        <tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Quietest electric we measured</td>
+          <td>GROWNSY, about 46 dB on its lowest setting (SP-1)</td>
+          <td>Our phone decibel-meter reading in the <a href="/tests/nosefrida-vs-grownsy-at-3am/">3AM pilot test</a></td>
+        </tr>
+        <tr>
+          <td>Quietest aspirator overall</td>
+          <td>Frida Baby NoseFrida (manual) — no motor noise</td>
+          <td>Tested by us; cleaning reset about 60–90 seconds</td>
+        </tr>
+        <tr>
+          <td>Momcozy BreezyClear / Braun BNA100US noise</td>
+          <td>Unknown — marketed as quiet, not tested by us, not ranked</td>
+          <td>Manufacturer specs only; Braun publishes no decibel figure</td>
+        </tr>
+        <tr>
+          <td>What quiet costs in cleanup time</td>
+          <td>Over 14 nightly resets: GROWNSY about 28–42 minutes total vs NoseFrida about 14–21 minutes</td>
+          <td>Our arithmetic from the timed reset ranges (120–180 sec vs 60–90 sec)</td>
+        </tr>
+        <tr>
+          <td>What quiet costs in money (November 22, 2026 snapshot)</td>
+          <td>GROWNSY <a href="https://pboost.me/e5PzqaWv">$33.99</a> (list <a href="https://pboost.me/e5PzqaWv">$39.99</a>) vs Momcozy BreezyClear $44.99 (was $49.99) — $11.00 apart that day; NoseFrida and Braun have no verified price here</td>
+          <td>Prices verified November 22, 2026 through our affiliate product library; the Momcozy figure is a dated snapshot with no affiliate link</td>
+        </tr>
+      </tbody>
+    </table></div>
+
 
     <p>A baby who wakes up congested at 2AM is already upset, and a loud buzzing motor next to their face does not help. Parents searching for the quietest electric nasal aspirator are usually asking a narrower question than the words suggest: will this thing wake the baby up more, or scare them off before the mucus is out? This guide answers that question with the only evidence we have — our own sound measurement — and labels everything else as manufacturer spec, not fact.</p>
 
@@ -132,6 +214,19 @@ const jsonLd = [
     <p>Yes, by definition: any electric aspirator has a motor, and any manual aspirator has none. The NoseFrida is completely silent because there is nothing to make noise. The real question is whether the electric you choose is quiet enough on its lowest setting — and for the Grownsy, our measurement says it is.</p>
     <h3>Does a quieter aspirator mean weaker suction?</h3>
     <p>Not necessarily. The Grownsy's SP-1 is both its quietest and its gentlest setting, but it has higher settings for thicker mucus — those are louder. Quietness tracks the setting, not the device's maximum power. A high maximum suction figure, like the Momcozy's 65 kPa, says nothing about how loud the device is at the low setting you will actually use most.</p>
+
+    <h3>When will the Momcozy and Braun be ranked on noise?</h3>
+    <p>Not until we measure them ourselves. Until then they stay on our not-yet list: marketed as quiet is a manufacturer claim, not a decibel reading, and Braun does not publish a decibel figure for the BNA100US. We will update this page with a measured reading, the suction setting it was taken at, and a new verified date if and when we test them.</p>
+
+    <h2>Sources and evidence</h2>
+    <ul>
+      <li><strong>Sound and cleaning times:</strong> our own <a href="/tests/nosefrida-vs-grownsy-at-3am/">NoseFrida vs Grownsy at 3AM pilot test</a> — GROWNSY about 46 dB on SP-1 (phone decibel meter, not a lab measurement), reset about 120–180 seconds; NoseFrida silent, reset about 60–90 seconds.</li>
+      <li><strong>Method:</strong> <a href="/methodology/">how we test baby gear</a> and the <a href="/methodology/3am-cleaning-test/">3AM Cleaning Test</a> explainer.</li>
+      <li><strong>Shortlist context:</strong> <a href="/best/baby-nasal-aspirators/">Best baby nasal aspirator for 3AM cleanup</a> — the same four models, with the same tested vs specs-only labels.</li>
+      <li><strong>Untested models:</strong> Momcozy BreezyClear and Braun BNA100US details above are manufacturer specs, labeled as such; neither has a sound reading from us, and Braun publishes no decibel figure.</li>
+      <li><strong>Prices and ratings:</strong> verified November 22, 2026 through our affiliate product library (PartnerBoost) and unchanged in the January 2, 2027 review of this page. The GROWNSY price is affiliate-linked; the Momcozy price is a dated snapshot with no affiliate link; NoseFrida and Braun carry plain Amazon links and no verified price.</li>
+    </ul>
+    <p><strong>What we have not done yet:</strong> measured the Momcozy or Braun for sound, timed their cleaning resets, or re-verified this page's prices since November 22, 2026. Those gaps are why this page ranks only the electric we measured.</p>
 
     <h2>Affiliate disclosure</h2>
     <p><em>Prices verified November 22, 2026, through our affiliate product library (PartnerBoost): GROWNSY <a href="https://pboost.me/e5PzqaWv">$33.99</a> (15% off <a href="https://pboost.me/e5PzqaWv">$39.99</a> list, in stock); Momcozy BreezyClear $44.99 (was $49.99, in stock). Prices change — check Amazon before buying. NoseFrida and Braun have no verified price here because those brands are not in that library; their links are plain Amazon links, not affiliate links.</em></p>
