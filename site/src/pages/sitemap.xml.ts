@@ -21,7 +21,7 @@ const pages = [
   ["/articles/best-nasal-aspirator-for-3am/", "2026-11-28", "monthly", "0.8"],
   ["/articles/how-to-clean-nosefrida-at-night/", "2026-11-26", "monthly", "0.8"],
   ["/articles/best-nasal-aspirator-for-newborns/", "2026-11-20", "monthly", "0.8"],
-  ["/articles/quietest-electric-nasal-aspirator/", "2026-11-22", "monthly", "0.8"],
+  ["/articles/quietest-electric-nasal-aspirator/", "2027-01-02", "monthly", "0.8"],
   ["/articles/nosefrida-vs-electric-nasal-aspirator/", "2026-11-24", "monthly", "0.8"],
   ["/articles/best-baby-deals-black-friday-2026/", "2026-11-25", "monthly", "0.8"],
   ["/tests/", "2026-11-18", "weekly", "0.9"],
